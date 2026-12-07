@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Buildwithparthi — Portfolio of Parthiban S, BCA CTIS Student at B.S. Abdur Rahman Crescent Institute of Science and Technology (Class of 2029) and Aspiring Cloud Engineer."
+  />
+  <title>Buildwithparthi | Parthiban S — Aspiring Cloud Engineer</title>
+
+  <!-- Google Fonts: Condensed Display + Clean Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle cinematic film-grain texture overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top animated reading/page progress indicator -->
+  <div class="page-progress" aria-hidden="true">
+    <div class="page-progress__bar" id="pageProgressBar"></div>
+  </div>
+
+  <!-- Custom desktop cursor & trailing ring (disabled automatically on touch / reduced-motion) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-trail" id="cursorTrail" aria-hidden="true"></div>
+
+  <!-- Fixed Minimal Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand-logo" aria-label="Buildwithparthi Home">
+        <span class="brand-logo__dot" aria-hidden="true"></span>
+        <span class="brand-logo__text">BUILDWITHPARTHI</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#journey" class="nav-link" data-section="journey">Journey</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        <li class="nav-links__cta-mobile">
+          <a href="#contact" class="btn-pill">Let’s Talk</a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-pill nav-cta">Let’s Talk</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Right-edge Cinematic Chapter Progress Indicator -->
+  <aside class="chapter-rail" aria-label="Section progress">
+    <ul class="chapter-rail__list">
+      <li>
+        <a href="#hero" class="chapter-dot is-active" data-section="hero" aria-label="Intro section">
+          <span class="chapter-dot__label">Intro</span>
+          <span class="chapter-dot__pip"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#about" class="chapter-dot" data-section="about" aria-label="About section">
+          <span class="chapter-dot__label">About</span>
+          <span class="chapter-dot__pip"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#projects" class="chapter-dot" data-section="projects" aria-label="Projects section">
+          <span class="chapter-dot__label">Projects</span>
+          <span class="chapter-dot__pip"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#skills" class="chapter-dot" data-section="skills" aria-label="Skills section">
+          <span class="chapter-dot__label">Skills</span>
+          <span class="chapter-dot__pip"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#journey" class="chapter-dot" data-section="journey" aria-label="Journey section">
+          <span class="chapter-dot__label">Journey</span>
+          <span class="chapter-dot__pip"></span>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" class="chapter-dot" data-section="contact" aria-label="Contact section">
+          <span class="chapter-dot__label">Contact</span>
+          <span class="chapter-dot__pip"></span>
+        </a>
+      </li>
+    </ul>
+  </aside>
+
+  <main class="site-main">
+    <!-- =========================================================
+         SECTION 1: HERO (Full-Screen Editorial Landing)
+         ========================================================= -->
+    <section class="hero section-observe" id="hero" data-section="hero">
+      <!-- Subtle ambient glow & parallax canvas layer -->
+      <div class="hero__backdrop" aria-hidden="true">
+        <div class="hero__glow hero__glow--primary" data-parallax="0.18"></div>
+        <div class="hero__glow hero__glow--secondary" data-parallax="-0.12"></div>
+        <div class="hero__grid-lines"></div>
+      </div>
+
+      <div class="container hero__grid">
+        <!-- Left Column: Condensed Display Identity -->
+        <div class="hero__content">
+          <p class="hero__greeting intro-reveal" style="--delay: 0.08s">HI, I'M</p>
+
+          <h1 class="hero__name" aria-label="Parthiban S">
+            <span class="hero__name-mask">
+              <span class="hero__name-line intro-slide" style="--delay: 0.16s">
+                PARTHIBAN <span class="hero__name-accent">S</span>
+              </span>
+            </span>
+          </h1>
+
+          <div class="hero__meta intro-reveal" style="--delay: 0.42s">
+            <p class="hero__role">BCA CTIS STUDENT</p>
+            <p class="hero__subtitle">Aspiring Cloud Engineer</p>
+            <p class="hero__intro">
+              Building my skills in code, cloud and technology.
+            </p>
+          </div>
+
+          <div class="hero__status intro-reveal" style="--delay: 0.56s">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="hero__status-text">
+              B.S. Abdur Rahman Crescent Institute of Science and Technology · Class of 2029 · Open to learning &amp; student collaborations
+            </span>
+          </div>
+
+          <div class="hero__actions intro-reveal" style="--delay: 0.68s">
+            <a href="#projects" class="btn-primary">
+              <span>Explore Work</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#about" class="btn-ghost">About Me</a>
+          </div>
+        </div>
+
+        <!-- Right Column: Fixed Portrait Character Stage (Alive in place on the right) -->
+        <div class="hero__visual">
+          <div class="portrait-backdrop-glow" aria-hidden="true"></div>
+          <div class="hero-character" id="heroCharacter">
+            <div class="particles" id="heroParticles" aria-hidden="true"></div>
+            <div class="character-tilt" id="characterTilt">
+              <div class="character-idle">
+                <div class="character-aura" aria-hidden="true"></div>
+                <img
+                  src="assets/parthiban-character.png"
+                  alt="Parthiban S — BCA CTIS Student and Aspiring Cloud Engineer"
+                  class="character-img"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div class="character-rim-glow" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-indicator__text">SCROLL</span>
+        <span class="scroll-indicator__line" aria-hidden="true">
+          <span class="scroll-indicator__pulse"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: ABOUT ME
+         ========================================================= -->
+    <section class="section about section-observe" id="about" data-section="about">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-eyebrow">01 / PROFILE</span>
+          <h2 class="section-title">ABOUT <span class="text-accent">ME</span></h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__lead reveal-on-scroll">
+            <p class="about__statement">
+              I’m <strong class="text-bright">Parthiban S</strong>, a first-step builder and
+              <strong class="text-bright">BCA CTIS</strong> student at
+              <strong class="text-bright">B.S. Abdur Rahman Crescent Institute of Science and Technology</strong> (graduating
+              <strong class="text-bright">2029</strong>), focused on turning curiosity into practical code
+              and cloud-ready thinking.
+            </p>
+            <p class="about__body">
+              Under the <span class="text-mono text-accent">Buildwithparthi</span> banner, I am establishing
+              strong fundamentals across C programming, Python, modern web interfaces, and cloud computing
+              concepts—documenting every step honestly as I grow from student experiments to real systems.
+            </p>
+
+            <!-- Clearly labeled placeholder for future bio details -->
+            <div class="placeholder-callout">
+              <span class="placeholder-tag">Bio Placeholder</span>
+              <p>
+                Add a short personal statement, areas of cloud interest (e.g., Linux, networking, or cloud
+                platforms), or downloadable resume link here when ready.
+              </p>
+            </div>
+          </div>
+
+          <aside class="about__specs reveal-on-scroll" style="--delay: 0.12s" aria-label="Profile quick facts">
+            <dl class="spec-list">
+              <div class="spec-item">
+                <dt>Name</dt>
+                <dd>Parthiban S</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Degree</dt>
+                <dd>BCA CTIS</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Institution</dt>
+                <dd>B.S. Abdur Rahman Crescent Institute of Science and Technology</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Graduation</dt>
+                <dd>2029</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Target Path</dt>
+                <dd>Aspiring Cloud Engineer</dd>
+              </div>
+              <div class="spec-item">
+                <dt>Brand</dt>
+                <dd class="text-accent">Buildwithparthi</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: PROJECTS
+         ========================================================= -->
+    <section class="section projects section-observe" id="projects" data-section="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal-on-scroll">
+          <div>
+            <span class="section-eyebrow">02 / SELECTED WORK</span>
+            <h2 class="section-title">FEATURED <span class="text-accent">PROJECTS</span></h2>
+          </div>
+          <p class="section-subtitle">
+            Active student builds and open slots reserved for upcoming work. No fabricated case studies.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Featured Student Project: FORGEX -->
+          <article class="project-card project-card--featured reveal-on-scroll">
+            <div class="project-card__top">
+              <span class="project-card__index">01</span>
+              <span class="status-badge status-badge--active">
+                <span class="status-badge__dot" aria-hidden="true"></span>
+                Student Project · In Development
+              </span>
+            </div>
+
+            <h3 class="project-card__title">FORGEX</h3>
+            <p class="project-card__desc">
+              A personal productivity dashboard currently being designed and built as a student project to
+              organize daily focus, tasks, and study workflows in a clean interface.
+            </p>
+
+            <ul class="tech-list" aria-label="Technologies used in FORGEX">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+
+            <div class="project-card__links">
+              <a
+                href="#contact"
+                class="project-link"
+                aria-label="FORGEX GitHub repository placeholder"
+                data-placeholder-link="github-forgex"
+              >
+                <span>GitHub [Placeholder]</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a
+                href="#contact"
+                class="project-link"
+                aria-label="FORGEX Live Demo placeholder"
+                data-placeholder-link="demo-forgex"
+              >
+                <span>Live Demo [Placeholder]</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Placeholder Project 02 -->
+          <article class="project-card project-card--placeholder reveal-on-scroll" style="--delay: 0.1s">
+            <div class="project-card__top">
+              <span class="project-card__index">02</span>
+              <span class="status-badge status-badge--placeholder">
+                Placeholder Slot
+              </span>
+            </div>
+
+            <h3 class="project-card__title">Cloud Lab / Static Hosting [Placeholder]</h3>
+            <p class="project-card__desc">
+              Reserved for an upcoming Cloud Computing fundamentals lab or deployment exercise—such as
+              hosting a static site, configuring storage, or documenting a cloud architecture setup.
+            </p>
+
+            <ul class="tech-list" aria-label="Planned technologies">
+              <li>Cloud Computing</li>
+              <li>HTML / CSS</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+
+            <div class="project-card__links">
+              <a href="#contact" class="project-link" data-placeholder-link="github-02">
+                <span>GitHub [Placeholder]</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#contact" class="project-link" data-placeholder-link="demo-02">
+                <span>Live Demo [Placeholder]</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Placeholder Project 03 -->
+          <article class="project-card project-card--placeholder reveal-on-scroll" style="--delay: 0.2s">
+            <div class="project-card__top">
+              <span class="project-card__index">03</span>
+              <span class="status-badge status-badge--placeholder">
+                Placeholder Slot
+              </span>
+            </div>
+
+            <h3 class="project-card__title">Python / C Utility [Placeholder]</h3>
+            <p class="project-card__desc">
+              Reserved for a foundational CLI tool or problem-solving repository built with Python or C
+              while practicing core logic, data structures, and clean version control.
+            </p>
+
+            <ul class="tech-list" aria-label="Planned technologies">
+              <li>Python</li>
+              <li>C</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+
+            <div class="project-card__links">
+              <a href="#contact" class="project-link" data-placeholder-link="github-03">
+                <span>GitHub [Placeholder]</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#contact" class="project-link" data-placeholder-link="demo-03">
+                <span>Live Demo [Placeholder]</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: SKILLS
+         ========================================================= -->
+    <section class="section skills section-observe" id="skills" data-section="skills">
+      <div class="container">
+        <div class="section-header section-header--split reveal-on-scroll">
+          <div>
+            <span class="section-eyebrow">03 / CORE TOOLKIT</span>
+            <h2 class="section-title">TECHNICAL <span class="text-accent">SKILLS</span></h2>
+          </div>
+          <p class="section-subtitle">
+            Foundational technologies I am actively learning and applying—presented without arbitrary percentages.
+          </p>
+        </div>
+
+        <ul class="skills__grid reveal-on-scroll" aria-label="Technical skills">
+          <li class="skill-tile">
+            <span class="skill-tile__code">01</span>
+            <span class="skill-tile__name">C</span>
+            <span class="skill-tile__category">Programming Foundations</span>
+          </li>
+          <li class="skill-tile">
+            <span class="skill-tile__code">02</span>
+            <span class="skill-tile__name">Python</span>
+            <span class="skill-tile__category">Scripting &amp; Logic</span>
+          </li>
+          <li class="skill-tile">
+            <span class="skill-tile__code">03</span>
+            <span class="skill-tile__name">HTML</span>
+            <span class="skill-tile__category">Semantic Structure</span>
+          </li>
+          <li class="skill-tile">
+            <span class="skill-tile__code">04</span>
+            <span class="skill-tile__name">CSS</span>
+            <span class="skill-tile__category">Responsive Styling</span>
+          </li>
+          <li class="skill-tile">
+            <span class="skill-tile__code">05</span>
+            <span class="skill-tile__name">JavaScript</span>
+            <span class="skill-tile__category">Interactive Web</span>
+          </li>
+          <li class="skill-tile">
+            <span class="skill-tile__code">06</span>
+            <span class="skill-tile__name">Cloud Computing</span>
+            <span class="skill-tile__category">Fundamentals &amp; Architecture</span>
+          </li>
+          <li class="skill-tile">
+            <span class="skill-tile__code">07</span>
+            <span class="skill-tile__name">Git &amp; GitHub</span>
+            <span class="skill-tile__category">Version Control</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: LEARNING JOURNEY
+         ========================================================= -->
+    <section class="section journey section-observe" id="journey" data-section="journey">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-eyebrow">04 / TIMELINE</span>
+          <h2 class="section-title">LEARNING <span class="text-accent">JOURNEY</span></h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal-on-scroll">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__meta">2026 — 2029</div>
+            <div class="timeline__content">
+              <h3>BCA CTIS · B.S. Abdur Rahman Crescent Institute of Science and Technology</h3>
+              <p>
+                Pursuing my undergraduate degree in Computer Applications with Cloud Technology &amp; Information
+                Security focus, graduating in 2029.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal-on-scroll" style="--delay: 0.1s">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__meta">Current Focus</div>
+            <div class="timeline__content">
+              <h3>Programming &amp; Web Foundations</h3>
+              <p>
+                Strengthening problem-solving with C and Python while building responsive interfaces using
+                HTML, CSS, JavaScript, and Git/GitHub workflows.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal-on-scroll" style="--delay: 0.18s">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__meta">In Development</div>
+            <div class="timeline__content">
+              <h3>Building FORGEX &amp; Cloud Fundamentals</h3>
+              <p>
+                Applying web development concepts to the FORGEX student productivity dashboard while exploring
+                core Cloud Computing principles toward an aspiring Cloud Engineer path.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--placeholder reveal-on-scroll" style="--delay: 0.26s">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__meta">Next Milestone [Placeholder]</div>
+            <div class="timeline__content">
+              <h3>Future Internships, Certifications &amp; Cloud Labs</h3>
+              <p>
+                Space reserved for upcoming cloud certifications, college hackathons, or hands-on internships
+                as they are earned—never invented in advance.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: CONTACT
+         ========================================================= -->
+    <section class="section contact section-observe" id="contact" data-section="contact">
+      <div class="container">
+        <div class="contact__wrapper reveal-on-scroll">
+          <div class="contact__intro">
+            <span class="section-eyebrow">05 / CONNECT</span>
+            <h2 class="contact__headline">
+              LET’S BUILD <span class="text-accent">SOMETHING</span>
+            </h2>
+            <p class="contact__copy">
+              Always open to connecting with fellow students, developers, and mentors in software and cloud
+              engineering. Reach out directly by email or connect on GitHub and LinkedIn.
+            </p>
+
+            <div class="contact__channels">
+              <div class="contact-channel">
+                <span class="contact-channel__label">Email</span>
+                <div class="contact-channel__row">
+                  <a href="mailto:parthibanparthi0318@gmail.com" class="contact-channel__value" id="emailValue">
+                    parthibanparthi0318@gmail.com
+                  </a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-channel">
+                <span class="contact-channel__label">GitHub</span>
+                <a
+                  href="https://github.com/Buildwithparthi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-channel__value"
+                >
+                  github.com/Buildwithparthi
+                </a>
+              </div>
+
+              <div class="contact-channel">
+                <span class="contact-channel__label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/parthiban-s-918982418"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-channel__value"
+                >
+                  linkedin.com/in/parthiban-s-918982418
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="contact-form__header">
+              <span class="placeholder-tag">Static Demo Form</span>
+              <p>Validates locally — or email directly via the link.</p>
+            </div>
+
+            <div class="form-field">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-field">
+              <label for="senderEmail">Email Address</label>
+              <input id="senderEmail" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell me about an idea, project, or study collaboration..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-primary--full">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="brand-logo brand-logo--sm">
+        <span class="brand-logo__dot" aria-hidden="true"></span>
+        <span class="brand-logo__text">BUILDWITHPARTHI</span>
+      </div>
+      <p class="site-footer__copy">
+        © <span id="footerYear">2026</span> Parthiban S · BCA CTIS · B.S. Abdur Rahman Crescent Institute of Science and Technology
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast notification for placeholder links / copy feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
