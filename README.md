@@ -1,5 +1,5 @@
 ## 🌐 My Portfolio
 
-Check out my personal portfolio website:
+Explore my personal portfolio showcasing my skills, projects, and journey as a BCA CTIS student and aspiring Cloud Engineer.
 
-🔗 [Visit My Portfolio](https://buildwithparthi.github.io/parthiban-portfolio/)
+🔗 [Visit My Portfolio](https://buildwithparthi.github.io/Parthiban-Portfolio/)
